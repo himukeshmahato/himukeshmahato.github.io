@@ -478,3 +478,13 @@ body {
     flex-wrap: wrap;
     margin-top: 12px;
 }
+
+/* Project and demo thumbnails: full 16/9 frame, nothing important cropped. */
+.project-card img, .project-thumb, .project-thumbnail, .demo-image, .demo-img,
+img[class*="thumb" i], img[class*="demo" i] {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain !important;
+    object-position: center !important;
+    background: #f6f9e3;
+}
